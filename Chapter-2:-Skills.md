@@ -47,6 +47,7 @@ Cost: 1
 [Any Offensive] 1d8+3 
 [Clash Win] Inflict {Cost+1} Sinking<img width="25" height="25" alt="25px-Sinking" src="https://github.com/user-attachments/assets/045fdfbb-5311-4692-9491-6394a6e1f71a" />   
 [Hit] Inflict {Cost+1} Burn<img width="25" height="25" alt="25px-Burn" src="https://github.com/user-attachments/assets/f65b7870-631b-4a3e-8645-ec1c09706394" />
+
 Modules: Burning, Sinking
 
 Now this looks a bit...clunky to read, lets clean it up a bit to make it easier to read.
@@ -57,6 +58,7 @@ Cost: 1
 [Blunt] 1d8+3 
 [Clash Win] Inflict 2 Sinking<img width="25" height="25" alt="25px-Sinking" src="https://github.com/user-attachments/assets/045fdfbb-5311-4692-9491-6394a6e1f71a" />  
 [Hit] Inflict 2 Burn<img width="25" height="25" alt="25px-Burn" src="https://github.com/user-attachments/assets/f65b7870-631b-4a3e-8645-ec1c09706394" />
+
 Modules: Burning, Sinking
 
 There we go, that looks better. This is the basics of creating your own skill, now this one isnt all that complete of course, as it doesnt have the last rank 1 module nor the rank 2 module, but this is enough for you to understand skill creation.
