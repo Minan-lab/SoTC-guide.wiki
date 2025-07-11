@@ -1,7 +1,4 @@
-# How to Create a Character in Stars of the City
-This guide assumes you have not created a character, and do in fact need help with creation.
 
-## Chapter 1: Stats
 Hi! It seems you, new player may be in need of some help in creating a character! Well, you've come to the right place, this guide will be your best friend in making your own city-goer to find their place in this crazy world. Now without further ado, let us begin with our stats!
 
 Stars of the City uses a standard array system to choose stats, no dice rolling or point buying here. You have a list of 6 numbers to allocate to your stats, those stats being:
