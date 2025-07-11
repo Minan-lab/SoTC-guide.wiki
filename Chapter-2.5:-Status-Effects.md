@@ -1,7 +1,8 @@
 Welcome to Status Effects! I was going to talk on it in the Skills Chapter but it would bloat it too much. So here we are!
+## Ailments and Boons
+The Effects listed below are effects which are able to be built around and have their own unique effects:
+### Ailments
 
-## Ailments
-These are negative effects you ***inflict*** on others in most cases:
 
 <img width="25" height="25" alt="25px-Burn" src="https://github.com/user-attachments/assets/f65b7870-631b-4a3e-8645-ec1c09706394" />Burn - At the end of a scene, take damage equal to the amount of burn on self, then halve the count.
 
@@ -23,8 +24,7 @@ Tremor cannot be stacked higher than 30.
 
 Cancels with Poise. For multiple Attack Weight, apply to all copies of the Die across targets.
 
-## Boons
-Effects which are gained and have positive effects that don't necessarily affect dice:
+### Boons
 
 
 <img width="25" height="25" alt="25px-Aggro" src="https://github.com/user-attachments/assets/e7fe2e87-6183-492e-90ca-9b29c3e82865" />Aggro - When an enemy attacks, you may Intercept in the following ways:
@@ -51,8 +51,10 @@ Cancels with Paralyze. For multiple Attack Weight, apply to all copies of the Di
 
 At the end of the Scene, remove all Thorns.
 
-## Buffs 
-Effects which solely affect the final value of rolled dice positively:
+## Buffs and Debuffs
+Simple effects that can be canceled out by their counterpart:
+### Buffs 
+
 
 <img width="25" height="25" alt="25px-Defense_Power_Up" src="https://github.com/user-attachments/assets/83deff2e-ec57-434f-a8de-cbab7a3d6118" />Endurance - Increase the power of all Defensive Dice by this buff.
 Remove all at the end of the scene.
@@ -66,6 +68,50 @@ Remove all at the end of the scene.
 <img width="25" height="25" alt="25px-Attack_Power_Up" src="https://github.com/user-attachments/assets/7c036c2f-8eed-4566-9946-c7782532d8b3" />Strength - Increase the power of all Offensive Dice by this buff.
 
 Remove all at the end of the scene.
+
+### Debuffs
+
+<img width="25" height="25" alt="25px-Attack_Power_Down" src="https://github.com/user-attachments/assets/c3a0a7d5-7128-4e48-b230-aa008eb4f09d" />Feeble -Decrease the power of all Offensive Dice by this debuff.
+
+Remove all at the end of the scene.
+
+<img width="25" height="25" alt="25px-Bind" src="https://github.com/user-attachments/assets/b58e4957-8eb7-47c1-a1b0-26fda0d9fe41" />Bind - At the start of a new scene, reduce the value of all Speed Dice by the value (to a minimum of 1), then remove all Bind.
+
+<img width="25" height="25" alt="25px-Defense_Power_Down" src="https://github.com/user-attachments/assets/ff661359-5591-46b0-939a-bd06be491c5d" />Disarm - Decrease the power of all Defensive Dice by this debuff.
+
+Remove all at the end of the scene.
+
+<img width="25" height="25" alt="25px-Fragile" src="https://github.com/user-attachments/assets/13a7736b-ecec-41b5-a445-3c4b15aa7d07" />Fragile - When taking damage, your damage affinities have +1 for every Fragile.
+
+Remove all at the end of the scene.
+
+## Special Effects
+
+These are effects that are either special as in they rely on another ailment, or they are wholly separate and attached to a skill or group of skills exclusively:
+
+<img width="25" height="25" alt="25px-Cumulus_Wall" src="https://github.com/user-attachments/assets/7a7e932b-cf76-4e53-b3bf-93ab05b1726d" />Stealth - Stealthed creature cannot be targeted except when the enemy responds to its attacks, and its attacks cannot be redirected. Remove at the end of the scene.
+
+<img width="25" height="25" alt="25px-Lightning_of_Suffering" src="https://github.com/user-attachments/assets/56716013-9d49-4e26-9049-b90b5cfa4542" />Shattered - Does not stack, lasts until the end of combat. All Damage affinities suffer +1, All Stagger affinities suffer +2.
+
+<img width="25" height="25" alt="25px-Penitence_-_Confession" src="https://github.com/user-attachments/assets/d95b00fd-1cda-452f-902a-81fce1cad74a" /> Revival - At the start of the next scene (before rolling speed dice), target defeated player character revives with 30HP, half their maximum Stagger Resist, no active E.G.O passives, and 3 Light.
+
+<img width="25" height="25" alt="25px-Sinking_Deluge" src="https://github.com/user-attachments/assets/5bfffa63-47c4-44cd-8652-aa41d1fbf9d6" />Sinking Deluge - Target takes Stagger = 3x their Sinking<img width="25" height="25" alt="25px-Sinking" src="https://github.com/user-attachments/assets/893bad36-6844-4f03-be0a-14f638b625ce" />, then remove all Sinking. For every 3 Stagger beyond what is needed to reduce Stagger Resist to 0, the target takes 2 damage.
+
+<img width="25" height="25" alt="25px-Spark" src="https://github.com/user-attachments/assets/4cbfa4a0-d1bb-4c0f-94f0-88d7f45e34f8" />Blaze - When triggering Blaze against a target, Inflict 1+X Burn<img width="25" height="25" alt="25px-Burn" src="https://github.com/user-attachments/assets/f65b7870-631b-4a3e-8645-ec1c09706394" /> against all their allies with less Burn than them. Where X is every 10 Burn above. If they have no valid allies, inflict 1 Burn to the target instead.
+
+<img width="25" height="25" alt="25px-Time_Moratorium" src="https://github.com/user-attachments/assets/477b5ef4-ac20-45d7-95ef-f6ee4fdc2809" />Time Moratorium - Does not stack. While active on self, all Buffs, Debuffs, Boons, and Ailments on self have no effects, including those that would reduce their potency, such as at the end of a scene. They can still have their amounts increased or reduced otherwise.
+
+At the start of the scene, after rolling Speed Dice, remove this effect.
+
+(Note: Time Moratorium does not prevent Triggers)
+
+<img width="25" height="25" alt="25px-Tremor_Burst" src="https://github.com/user-attachments/assets/352a9d03-0ba6-4d73-8f1d-7741eb217de2" />Tremor Burst - the target takes Stagger = their Tremor value.
+
+Tremor Burst does not innately reduce the target’s Tremor<img width="25" height="25" alt="25px-Tremor" src="https://github.com/user-attachments/assets/42bc8fc8-d385-4878-a0fd-3430a3573a54" />, but many effects that trigger Tremor Burst will do so.
+
+
+
+
 
 
 
