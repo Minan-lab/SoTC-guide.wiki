@@ -51,6 +51,21 @@ Cancels with Paralyze. For multiple Attack Weight, apply to all copies of the Di
 
 At the end of the Scene, remove all Thorns.
 
+## Buffs 
+Effects which solely affect the final value of rolled dice positively:
+<img width="25" height="25" alt="25px-Defense_Power_Up" src="https://github.com/user-attachments/assets/83deff2e-ec57-434f-a8de-cbab7a3d6118" />Endurance - Increase the power of all Defensive Dice by this buff.
+
+Remove all at the end of the scene.
+
+<img width="25" height="25" alt="25px-Haste" src="https://github.com/user-attachments/assets/ebf55671-0548-4601-98a5-8b65a7c9f6f0" />Haste - At the start of a new scene, increase the value of all Speed Dice by the value, then remove all Haste.(e.g. your Speed Dice rolls a 6 and you have 2 Haste, your one speed dice then becomes 8 for this scene)
+<img width="25" height="25" alt="25px-Protection" src="https://github.com/user-attachments/assets/af09d7ab-57b2-4fab-9118-40bf41014939" />Protection - When taking damage, your damage affinities have -1 for every Protection. This applies even when staggered.
+
+Remove all at the end of the scene.
+
+<img width="25" height="25" alt="25px-Attack_Power_Up" src="https://github.com/user-attachments/assets/7c036c2f-8eed-4566-9946-c7782532d8b3" />Strength - Increase the power of all Offensive Dice by this buff.
+
+Remove all at the end of the scene.
+
 
 
 
