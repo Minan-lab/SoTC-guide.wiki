@@ -24,11 +24,33 @@ Tremor cannot be stacked higher than 30.
 Cancels with Poise. For multiple Attack Weight, apply to all copies of the Die across targets.
 
 ## Boons
-<img width="25" height="25" alt="25px-Aggro" src="https://github.com/user-attachments/assets/e7fe2e87-6183-492e-90ca-9b29c3e82865" />Aggro -
-<img width="25" height="25" alt="25px-Charge" src="https://github.com/user-attachments/assets/f9dc244b-1468-4299-9ab4-97bc2cb8f271" />Charge -
-<img width="25" height="25" alt="25px-Defensive_Stance" src="https://github.com/user-attachments/assets/3db8c7f7-d3dd-489f-8fc4-d63ecfb39f77" />Safeguard - 
-<img width="25" height="25" alt="25px-Poise" src="https://github.com/user-attachments/assets/c34ea4c2-afce-4600-ab82-a6bde25002b1" />Poise - 
-<img width="25" height="25" alt="25px-Barbed_Lasso" src="https://github.com/user-attachments/assets/8337be83-46c2-4ac2-933b-2c81948b6fc6" />Thorns - 
+Effects which are gained and have positive effects that don't necessarily affect dice:
+
+
+<img width="25" height="25" alt="25px-Aggro" src="https://github.com/user-attachments/assets/e7fe2e87-6183-492e-90ca-9b29c3e82865" />Aggro - When an enemy attacks, you may Intercept in the following ways:
+
+If you have a Speed Die, you may add your Aggro to the value, if the total is equal to or greater than the opposing Speed Die, you may use your Speed Die to intercept.
+
+If the opposing Speed Die is equal to or lower than your Aggro. You may intercept without spending a Speed Die, but only being able to deploy saved dice in response..
+
+At the end of each scene, halve the Count.
+
+<img width="25" height="25" alt="25px-Charge" src="https://github.com/user-attachments/assets/f9dc244b-1468-4299-9ab4-97bc2cb8f271" />Charge - When you roll a die (Not including Speed Dice), you may spend 1 Charge to re-roll it. Only once per Die.
+
+Charge is also used as a resource for various skills to consume.
+
+<img width="25" height="25" alt="25px-Defensive_Stance" src="https://github.com/user-attachments/assets/3db8c7f7-d3dd-489f-8fc4-d63ecfb39f77" />Safeguard - When you gain a Debuff or Ailment, nullify it and reduce this boon by 1. This nullifies the entirety of 1 stack, but does not nullify multiple stacks applied at once.
+
+You cannot choose whether or not to use this boon or save it for later, it must be used when gaining a Debuff or Ailment.
+
+<img width="25" height="25" alt="25px-Poise" src="https://github.com/user-attachments/assets/c34ea4c2-afce-4600-ab82-a6bde25002b1" />Poise - When rolling a die, automatically take the maximum value, then reduce Poise by 1.
+
+Cancels with Paralyze. For multiple Attack Weight, apply to all copies of the Die across targets.
+ 
+<img width="25" height="25" alt="25px-Barbed_Lasso" src="https://github.com/user-attachments/assets/8337be83-46c2-4ac2-933b-2c81948b6fc6" />Thorns - When hit by an attack, the attacker loses HP = this boon’s Count. If the hit was a Crit, double the damage dealt by this boon.
+
+At the end of the Scene, remove all Thorns.
+
 
 
 
